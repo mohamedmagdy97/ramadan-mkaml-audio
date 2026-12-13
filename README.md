@@ -29,3 +29,14 @@ file is up (the button just stops; nothing breaks).
   shows ayat from the app's bundled dataset.
 - No personal data, no analytics. GitHub Pages sees the request IP like any web server
   (stated in the app's privacy page).
+
+## Adhan (P39)
+
+«الأذان كامل» downloads one voice when the person picks it, never bundled.
+
+- `adhan/<id>.m4a`: the whole adhan (AAC 48 kbps, mono, 22.05 kHz, -16 LUFS, silence trimmed): Android plays it.
+- `adhan/adhan_<id>.caf`: the first 30 s (IMA4, faded out): iOS plays it as the notification sound
+  (`Library/Sounds`; iOS plays nothing longer than 30 s).
+- Voices: `makkah`, `hussary`, `aqsa`, `abdulbasit`, `qatami`; Fajr: `madinah_fajr` (has «الصلاة خير من النوم»).
+- `eid_takbeer.m4a`: Eid takbeer, not wired in the app yet.
+- Source: the owner's files (2026-12-13). Same rule as stories: never replace a file under the same name.
