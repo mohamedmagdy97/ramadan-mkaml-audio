@@ -40,3 +40,4 @@ file is up (the button just stops; nothing breaks).
 - Voices: `makkah`, `hussary`, `aqsa`, `abdulbasit`, `qatami`; Fajr: `madinah_fajr` (has «الصلاة خير من النوم»).
 - `eid_takbeer.m4a`: Eid takbeer, not wired in the app yet.
 - Source: the owner's files (2026-12-13). Same rule as stories: never replace a file under the same name.
+- Eid takbeer: `eid_takbeer.m4a` (`et_01`), `takbeer_<item id>.m4a` for the other wordings (`tool/audio/install_takbeer_clips.py`).
